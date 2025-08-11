@@ -8,20 +8,11 @@ export default defineConfig({
   root: path.resolve(__dirname, 'src'),
   plugins: [
     viteImagemin({
-      gifsicle: {
-        optimizationLevel: 7,
-        interlaced: false,
-      },
-      optipng: {
-        optimizationLevel: 7,
-      },
-      mozjpeg: {
+      webp: {
         quality: 75,
+        lossless: false
       },
-      pngquant: {
-        quality: [0.8, 0.9],
-        speed: 4,
-      },
+      
       svgo: {
         plugins: [
           {
