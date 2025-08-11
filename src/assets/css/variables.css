@@ -1,0 +1,12 @@
+:root{
+  --primaryDark: rgba(49, 49, 49, 1);
+  --primaryWhite: rgba(255, 255, 255, 1);
+  --primaryRed: rgba(245, 73, 50, 1);
+  --primaryBlue: rgba(48, 87, 162, 1);
+  --primaryYellow: rgba(251, 206, 81, 1);
+  --secondaryDark: rgba(31, 31, 31, 1);
+  --disabledGrey: rgba(214, 214, 214, 1);
+
+  --fontTexts: 'Golos Text', sans-serif;
+  --fontTitles: 'Merriweather', serif;
+}

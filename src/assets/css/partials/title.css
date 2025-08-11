@@ -1,0 +1,44 @@
+.title {
+  font-family: var(--fontTitles);
+  color: var(--primaryDark);
+  font-weight: 400;
+  text-align: left;
+  letter-spacing: 0.05rem;
+  text-transform: uppercase;
+}
+
+.title--level-2{
+  font-size: 3.375rem;
+  letter-spacing: 0.06875rem;
+  line-height: 120%;
+}
+
+.title--level-3{
+  font-size: 2.25rem;
+  line-height: 135%;
+  letter-spacing: 0.03125rem;
+}
+
+.title--red{
+  font-weight: 600;
+  color: var(--primaryRed);
+}
+
+@media (max-width:767px) {
+  .title{
+    font-size: 2.25rem;
+    font-weight: 400;
+    line-height: 110%;
+  }
+
+  .title--level-3{
+    font-size: 1.75rem;
+    font-weight: 400;
+    line-height: 135%;
+    letter-spacing: 0;
+  }
+
+  .title--red{
+    letter-spacing: 0.05rem;
+  }
+}

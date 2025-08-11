@@ -1,0 +1,24 @@
+.support{
+  margin-top: 5.0625rem;
+}
+.support__title{
+  width:95%;
+  margin-top:1.9rem;
+}
+
+@media (max-width: 767px) {
+  .support{
+    margin-top:3rem;
+  }
+  .support__title{
+    margin-top:0;
+  }
+  .split-mobile {
+    display: inline-block;
+    margin-top:16.3125rem;
+  }
+  .support__image{
+    position: absolute;
+    top: -24.25rem;
+  }
+}

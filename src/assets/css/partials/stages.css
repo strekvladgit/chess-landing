@@ -1,0 +1,167 @@
+.stages{
+  margin-top:12.5625rem;
+}
+
+.stages__subtitle{
+  position: absolute;
+  bottom: 0.625rem;
+  left:18.8125rem;
+  max-width:17.5rem;
+  color: var(--primaryBlue);
+  font-family: var(--fontTexts);
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: 0;
+}
+
+.stages-grid{
+  margin-top:3.375rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* 3 колонки */
+  grid-template-rows: 7rem 7rem 8.5rem;
+  gap:1.25rem;
+}
+.stages-grid:after{
+  content: '';
+  display: block;
+  position: absolute;
+  right:-3.9375rem;
+  bottom: -0.125rem;
+  width:25.0625rem;
+  height: 14.6875rem;
+  background: center / cover url('/assets/img/plane.png');
+}
+
+.stages-grid__item{
+  position: relative;
+  display: flex;
+  gap:1rem;
+  flex:1;
+  padding:1.25rem 1.3125rem 1.25rem 1.25rem;
+  background: center / cover url(/assets/img/stages-grid-bg-type1.jpg) no-repeat;
+}
+
+.stages-grid__cell:nth-child(2) {
+  grid-row: span 2;  
+}
+.stages-grid__cell:nth-child(2) .stages-grid__item{
+  background: center / cover url(/assets/img/stages-grid-bg-type2.jpg) no-repeat;
+  height: 100%;
+}
+
+.stages-grid__cell:nth-child(4) .stages-grid__item{
+  background: center / cover url(/assets/img/stages-grid-bg-type3.jpg) no-repeat;
+}
+
+.stages-grid__cell:nth-child(1), .stages-grid__cell:nth-child(3){
+  display: flex;
+  gap: 1.25rem;
+  grid-column: span 2;
+}
+
+.stages-grid__cell:nth-child(5){
+  grid-column: span 2;
+}
+
+.stages-grid__cell:nth-child(5) .stages-grid__item {
+  background: center / cover url(/assets/img/stages-grid-bg-type4.jpg) no-repeat;
+}
+
+.stages-grid__cell:nth-child(5) .stages-grid__item .stages-grid__text{
+  max-width:27.875rem;
+}
+
+.stages-grid__number{
+  flex-shrink: 0;
+  width:2.25rem;
+  height: 2.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--primaryWhite);
+  color: var(--primaryDark);
+  font-family: var(--fontTexts);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 120%;
+  border-radius: 50%;
+}
+
+.stages-grid__text{
+  color: var(--primaryDark);
+  font-family: var(--fontTexts);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.stages__controls {
+  display: none;
+}
+
+@media (max-width: 767px) {
+
+  .stages{
+    margin-top:7.5rem;
+  }
+
+  .stages-grid{
+    display: flex;
+    flex-direction: column;
+    margin-top:9.25rem;
+  }
+
+  .stages__subtitle{
+    position: static;
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 120%;
+    margin-top:0.875rem;
+    max-width: 100%;
+  }
+
+  .stages-grid__cell:nth-child(1), .stages-grid__cell:nth-child(3){
+    flex-direction: column;
+    gap:0; 
+  }
+
+  .stages-grid__cell:nth-child(2) .stages-grid__item, .stages-grid__cell:nth-child(4) .stages-grid__item, .stages-grid__cell:nth-child(5) .stages-grid__item, .stages-grid__item{
+    background: none;
+  }
+
+  .stages-grid:after{
+    width:20.9375rem;
+    height: 11.375rem;
+    bottom: auto;
+    top:-8rem;
+    left:0;
+    background: center / cover url(/assets/img/plane-mobile.png);
+  }
+
+  .stages-grid__cell{
+    height: 18.75rem;
+    background: center / cover url(/assets/img/stages-grid-bg-mobile.jpg) no-repeat;
+    padding:3.9375rem 1.25rem 2.125rem;
+  }
+
+  .stages-grid__item{
+    padding:0;
+    margin-bottom: 1.875rem;
+  }
+
+  .stages-grid__text{
+    font-size: 1.125rem;
+    font-weight: 500;
+    line-height: 120%;
+  }
+
+  .stages__controls{
+    display: flex;
+    justify-content: center;
+    margin-top:1.75rem;
+  }
+
+}

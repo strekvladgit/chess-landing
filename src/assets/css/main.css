@@ -1,0 +1,16 @@
+@import url('./variables.css');
+@import url('./reset.css');
+@import url('./grid.css');
+@import url('./fonts.css');
+@import url('./animations.css');
+@import url('./partials/slider.css');
+@import url('./partials/main-section.css');
+@import url('./partials/button.css');
+@import url('./partials/marquee.css');
+@import url('./partials/support.css');
+@import url('./partials/title.css');
+@import url('./partials/about.css');
+@import url('./partials/about-table.css');
+@import url('./partials/stages.css');
+@import url('./partials/members.css');
+@import url('./partials/footer.css');
