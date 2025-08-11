@@ -27,10 +27,8 @@ export const initSlider = ({selector, navigation, itemsPerSlide, loop=true, auto
   const slidesArray = setItems(items, itemsPerSlide);
   const slidesNumber = slidesArray.length;
   let currentIndex = 0;
-  let slidesMaxHeight = 0;
 
   items.forEach(item => {
-    slidesMaxHeight = Math.max(item.offsetHeight, slidesMaxHeight);
     item.style.width = `${100 / itemsPerSlide}%`
   })
 
@@ -43,7 +41,6 @@ export const initSlider = ({selector, navigation, itemsPerSlide, loop=true, auto
   })
 
   slider.classList.add('slider')
-  slider.style.height = `${slidesMaxHeight}px`;
   slider.append(...slidesRendered)
 
   const setDisabledButton = (buttonNext, buttonPrev) => {
